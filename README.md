@@ -1,0 +1,2 @@
+# Deep-Learning-For-Automated-Software-Bug-Detection-And-Classification
+This project develops an AI-based system to automatically detect and classify software bugs. It uses deep learning models like CodeBERT to analyze source code and identify errors such as syntax, logical, and runtime errors. The system uses datasets from GitHub and Bugzilla to improve accuracy and helps developers reduce debugging time.
